@@ -1,17 +1,21 @@
-#pygame.display related constants
+# pygame.display related constants
 SCREEN_WIDTH = 1280
 SCREEN_HEIGHT = 720
 
-#CircleShape related constants
+# CircleShape related constants
 LINE_WIDTH = 2
 
-#Player related constants
+# Player related constants
 PLAYER_RADIUS = 20
 PLAYER_TURN_SPEED = 300
 PLAYER_SPEED = 200
+PLAYER_SHOOT_SPEED = 500
 
 # Asteroid related constants
 ASTEROID_MIN_RADIUS = 20
 ASTEROID_KINDS = 3
 ASTEROID_SPAWN_RATE_SECONDS = 0.8
 ASTEROID_MAX_RADIUS = ASTEROID_MIN_RADIUS * ASTEROID_KINDS
+
+# Blaster related constants
+SHOT_RADIUS = 5
